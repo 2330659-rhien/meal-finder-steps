@@ -26,6 +26,11 @@
 .meal-card img {
   height: 220px;
   object-fit: cover;
+  transition: transform 0.3s ease; 
+.meal-card:hover img {               
+  transform: scale(1.03);
+}
+
 }
 
 .instructions {
