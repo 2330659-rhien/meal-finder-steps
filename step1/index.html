@@ -9,21 +9,22 @@
 
   <!-- ===== HEADER ===== -->
   <header>
-    <h1>Meal Finder</h1>
+    <h1>MealFinder</h1>
     <p>Search meals using TheMealDB API</p>
   </header>
 
   <!-- ===== MAIN ===== -->
   <main>
-    <form id="search-form">
-      <label for="search-input">Meal name</label>
-      <input type="text" id="search-input" placeholder="e.g. chicken">
+    <form id="search-form" aria-label="Meal search form">
+  <label for="search-input">Meal name</label>
+  <input type="text" id="search-input" placeholder="e.g. chicken" required>
 
-      <label for="count-input">How many results?</label>
-      <input type="number" id="count-input" min="1" value="5">
+  <label for="count-input">How many results?</label>
+  <input type="number" id="count-input" min="1" max="20" value="5" required>
 
-      <button type="submit">Search</button>
-    </form>
+  <button type="submit">Search</button>
+</form>
+
 
     <div id="status"></div>
     <div id="results"></div>
