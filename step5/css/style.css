@@ -8,8 +8,9 @@
 .search-card {
   margin-top: -2.5rem;
   border: none;
-  border-radius: 1rem;
+  border-radius: 16px;
 }
+
 
 .meal-card {
   border: none;
