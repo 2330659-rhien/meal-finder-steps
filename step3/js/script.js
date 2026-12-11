@@ -12,6 +12,8 @@ document.getElementById("year").textContent = new Date().getFullYear();
 form.addEventListener("submit", async (event) => {
   event.preventDefault();
   const text = searchInput.value.trim();
+    if (!text) return;
+
 
   // Replace "typedtext" with the actual typed words
   const response = await fetch(API_URL + encodeURIComponent(text));
