@@ -1,0 +1,36 @@
+/* ===== Custom styles on top of Bootstrap ===== */
+
+.hero {
+  background: linear-gradient(135deg, #f7971e 0%, #d35400 50%, #6d214f 100%);
+  padding-bottom: 4rem !important;
+}
+
+.search-card {
+  margin-top: -2.5rem;
+  border: none;
+  border-radius: 1rem;
+}
+
+.meal-card {
+  border: none;
+  border-radius: 1rem;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.meal-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.15) !important;
+}
+
+.meal-card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+.instructions {
+  white-space: pre-line;
+  font-size: 0.9rem;
+  max-height: 260px;
+  overflow-y: auto;
+}

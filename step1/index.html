@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meal Finder | TheMealDB Search</title>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <h1>Meal Finder</h1>
+    <p>Search meals using TheMealDB API</p>
+  </header>
+
+  <!-- ===== MAIN ===== -->
+  <main>
+    <form id="search-form">
+      <label for="search-input">Meal name</label>
+      <input type="text" id="search-input" placeholder="e.g. chicken">
+
+      <label for="count-input">How many results?</label>
+      <input type="number" id="count-input" min="1" value="5">
+
+      <button type="submit">Search</button>
+    </form>
+
+    <div id="status"></div>
+    <div id="results"></div>
+    <button id="show-all-btn">SHOW ALL</button>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>&copy; 2026 Meal Finder</p>
+  </footer>
+
+</body>
+</html>
