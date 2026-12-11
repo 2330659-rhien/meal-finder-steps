@@ -29,6 +29,11 @@ form.addEventListener("submit", async (event) => {
   // Show only as many as the user asked for
   displayMeals(allMeals.slice(0, count));
   shownCount = Math.min(count, allMeals.length);
+    const safeCount = count > 0 ? count : 1;
+      displayMeals(allMeals.slice(0, safeCount));
+  shownCount = Math.min(safeCount, allMeals.length);
+
+
 
   // SHOW ALL only if more meals are hidden
   if (allMeals.length > shownCount) {
